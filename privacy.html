@@ -7,7 +7,7 @@ Privacy Policy
 
   Our core privacy principle
   Ordo Block works on your device. It needs no account and collects no personal information. Your messages, chosen apps, orders and savings never leave your
-  phone. The only data sent off your device is the anonymous setup analytics described below.
+  phone. The only data that leaves your phone is the limited setup analytics described below.
 
   Accessibility Service
   Ordo Block uses Android's Accessibility Service for one specific purpose: to detect when you open an app that you have chosen for Ordo Block to watch
@@ -44,16 +44,21 @@ Privacy Policy
   Ordo Block requests no other permissions.
 
   Advertising and analytics
-  Ordo Block has no ads and no ad tracking. To improve setup, the app sends anonymous usage events while you complete onboarding – for example, which setup
-  screen you reached and whether you started a free trial. Events stop once a trial starts. They are linked to a random ID, not to you, and never include
-  your name, email, messages, the apps you block, or your IP address. We use PostHog to process these events on our behalf.
+  Ordo Block shows no ads inside the app. To improve setup and to understand which ads bring people to Ordo Block, the app uses two analytics services while you set up. All of this stops the moment you start a trial, and none of it includes your name, email, messages, or the apps you choose to block.
+
+  PostHog records anonymous setup events (for example, which setup screen you reached and whether you started a trial). They are linked to a random ID, not to you. PostHog uses your IP address to work out an approximate location (country and city), then discards it – your IP address is never stored.
+  Google Analytics for Firebase records a small set of setup events (opening the app, starting setup, choosing your apps, finishing setup, and starting a trial) together with an app-instance ID, your Android Advertising ID, your device model and Android version, and an approximate location worked out from a masked (shortened) IP address. This helps us measure which ads bring real users. We never store your full IP address.
+
+  In the UK, the EU and EEA, and Switzerland, we ask for your consent before any of the Firebase data above is collected. Firebase is provided by Google; see Google's privacy policy at https://policies.google.com/privacy.
+
+  You can reset or delete your Android Advertising ID at any time: open your device Settings, go to Privacy → Ads (on some phones, Settings → Google → Ads), and tap "Reset advertising ID" or "Delete advertising ID". Deleting it stops that ID being shared with apps.
 
   Subscription and payments
   Ordo Block is offered as a paid subscription, following a free trial. Payment is processed by Google Play Billing, and your subscription is managed
   through your Google Play account. Retro Labs Design never sees or stores your payment details.
 
   Third parties
-  We don't sell or share your data. PostHog processes the anonymous setup analytics only on our behalf, as our service provider.
+  We don't sell your data. PostHog and Google (Google Analytics for Firebase) process the setup analytics described above on our behalf. Google also uses the Firebase data and your Advertising ID to measure how our ads perform in Google Ads, under Google's privacy policy.
 
   Children
   Ordo Block is not directed at children under 13 and does not knowingly collect any data from them. Because Ordo Block does not collect personal data from
